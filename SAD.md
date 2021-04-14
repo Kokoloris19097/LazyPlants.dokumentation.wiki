@@ -18,17 +18,17 @@ The scope of this SAD is to show the architecture of the project. Affected are t
 
 
 ## 2. Architectural Representation
-![MVC](https://raw.githubusercontent.com/jdk-21/lazyplants/master/docs/UC/MVC-Diagram.png)
+![MVC](https://raw.githubusercontent.com/Kokoloris19097/LazyPlants.dokumentation/master/UC/MVC-Diagram.png)
 
 ## 3.Architectural Goals and Constraints 
 
 
 ## 4. Use-Case View 
-[Use Case Diagram ADD Plant](https://raw.githubusercontent.com/jdk-21/lazyplants/master/docs/UC/uc-add-plant.png)
-[Use Case Diagram Water Plant](https://raw.githubusercontent.com/jdk-21/lazyplants/master/docs/UC/uc-water-plants.png)
+[Use Case Diagram ADD Plant](https://raw.githubusercontent.com/Kokoloris19097/LazyPlants.dokumentation/master/UC/uc-add-plant.png)
+[Use Case Diagram Water Plant](https://raw.githubusercontent.com/Kokoloris19097/LazyPlants.dokumentation/master/UC/uc-water-plants.png)
 
 ## 5. Logical View
-[MVC-UML](https://raw.githubusercontent.com/jdk-21/lazyplants/master/docs/UML/out/class_diagram_20201208.png)
+[MVC-UML](https://raw.githubusercontent.com/Kokoloris19097/LazyPlants.dokumentation/master/UML/out/class_diagram_20201208.png)
 
 
 ## 6. Process View
@@ -39,10 +39,10 @@ The scope of this SAD is to show the architecture of the project. Affected are t
 
 
 ## 8. Implementation View
-[UML](https://raw.githubusercontent.com/jdk-21/lazyplants/master/docs/UC/classdiagramm.png)
+[UML](https://raw.githubusercontent.com/Kokoloris19097/LazyPlants.dokumentation/master/UC/classdiagramm.png)
 
 ## 9. Data View
-![Database Design](https://raw.githubusercontent.com/jdk-21/lazyplants/master/docs/UC/databasediagramm.png)
+![Database Design](https://raw.githubusercontent.com/Kokoloris19097/LazyPlants.dokumentation/master/UC/databasediagramm.png)
 
 ## 10. Size and Performance
 
