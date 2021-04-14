@@ -186,4 +186,4 @@ include legal, quality and regulatory standards, industry standards for usabilit
 
  - Database Diagramm
 
-![](https://github.com/Kokoloris19097/LazyPlants.dokumentation/blob/master/UC/databasediagramm.PNG)
+![](https://github.com/Kokoloris19097/LazyPlants.dokumentation/blob/master/UC/databasediagramm.png)
