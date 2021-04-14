@@ -182,8 +182,8 @@ include legal, quality and regulatory standards, industry standards for usabilit
 ## 4. Supporting Information
  - Class Diagramm
 
-![](https://github.com/Kokoloris19097/LazyPlants.dokumentation/master/UC/classdiagramm.png)
+![](https://github.com/Kokoloris19097/LazyPlants.dokumentation/blob/master/UC/classdiagramm.png)
 
  - Database Diagramm
 
-![](https://github.com/Kokoloris19097/LazyPlants.dokumentation/master/UC/databasediagramm.PNG)
+![](https://github.com/Kokoloris19097/LazyPlants.dokumentation/blob/master/UC/databasediagramm.PNG)
