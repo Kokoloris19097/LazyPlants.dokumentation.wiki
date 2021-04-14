@@ -81,7 +81,7 @@ This section gives a quick overiew overview of the SRS: In the next chapter, the
 Our vision is to create an automatic plant watering system for all those that cant keep their plants alive because they’re too lazy to water them. With "LazyPlants" we want to save those sad, dried out plants. To give them back the joy of life, we want to develop a cost-effective solution. The plants should be optimally monitored and supplied by microcontrollers and sensors.
 
 ### 2.2 Use Case Diagram
-![Use Case Diagram](https://raw.githubusercontent.com/jdk-21/lazyplants/master/docs/UC/Use-Case-Diagram.png)
+![Use Case Diagram](https://raw.githubusercontent.com/Kokoloris19097/LazyPlants.dokumentation/master/UC/Use-Case-Diagram.png)
 
 ### 2.3 Technology Stack
 to be determined (tbd)
@@ -91,11 +91,11 @@ This section will list all functional requirements for "LazyPlants" and explains
 
 ### 3.1 Functionality
 #### 3.1.1 Add Plant
-Every user can add their plants that they want to either get watered automatically or get a reminder to water them. First step is to register the ESP, after that the user needs to type in a name for it’s new plant. When adding the ESP and name happend, they can also insert a picture of the added plant. [UC: Add Plant](https://github.com/jdk-21/lazyplants/blob/master/docs/UC/uc-add-plant.md)
+Every user can add their plants that they want to either get watered automatically or get a reminder to water them. First step is to register the ESP, after that the user needs to type in a name for it’s new plant. When adding the ESP and name happend, they can also insert a picture of the added plant. [UC: Add Plant](https://github.com/Kokoloris19097/LazyPlants.dokumentation/blob/master/UC/uc-add-plant.md)
 
 #### 3.1.2 Water Plants
 The user can start the watering mechanism manually. When the moisture of the plant is low, the app shows you that the plant needs water and that you can water them. When there is enough moisture, you can't water your plant. This pervents that the user overwaters their plants.
-[UC: Water Plants](https://github.com/jdk-21/lazyplants/blob/master/docs/UC/uc-water-plants.md)
+[UC: Water Plants](https://github.com/Kokoloris19097/LazyPlants.dokumentation/blob/master/UC/uc-water-plants.md)
 
 ## 3.2 Usability
 [This section should include all of those requirements that affect usability. For example,
@@ -182,8 +182,8 @@ include legal, quality and regulatory standards, industry standards for usabilit
 ## 4. Supporting Information
  - Class Diagramm
 
-![](https://github.com/jdk-21/lazyplants/blob/master/docs/UC/classdiagramm.png)
+![](https://github.com/Kokoloris19097/LazyPlants.dokumentation/master/UC/classdiagramm.png)
 
  - Database Diagramm
 
-![](https://github.com/jdk-21/lazyplants/blob/master/docs/UC/databasediagramm.PNG)
+![](https://github.com/Kokoloris19097/LazyPlants.dokumentation/master/UC/databasediagramm.PNG)
